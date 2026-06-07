@@ -1,6 +1,6 @@
 # Linear Regression - Forward and Backward Propagation
 
-Implementation of linear regression using gradient descent with forward and backward propagation, built from scratch using NumPy's mathmetical operations.
+Implementation of linear regression using gradient descent with forward and backward propagation, built from scratch using NumPy's mathematical operations.
 
 ## Overview
 
